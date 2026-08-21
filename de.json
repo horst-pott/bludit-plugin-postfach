@@ -1,0 +1,6 @@
+{
+    "plugin-data": {
+        "name": "Postfach",
+        "description": "Internes Postfach: alle Benutzer können sich gegenseitig Nachrichten schreiben. Systemmeldungen (z. B. Kategorie-Fehler) landen automatisch hier."
+    }
+}

@@ -1,0 +1,6 @@
+{
+    "plugin-data": {
+        "name": "Mailbox",
+        "description": "Internal mailbox: all users can message each other. System notifications (e.g. category errors) land here automatically."
+    }
+}

@@ -10,6 +10,8 @@ mit Popup-Benachrichtigung für Redaktions-Nachrichten an die Nutzer bereitstell
 - Nachrichten können von Redakteuren verfasst und verwaltet werden
 - Einstellungen unter Plugins → Postfach → Einstellungen
 
+![Nachricht verfassen und Postfach-Übersicht](postfach-04-popup-live-send.png)
+
 ## Installation
 
 1. Dieses Repository als ZIP herunterladen
